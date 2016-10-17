@@ -77,3 +77,6 @@ will draw the current frame on the window.
 ### double update_window()
 will update the back frame so we can draw to it.  
 It will return how much time has passed since the last update call
+
+### void close_window()
+closes the window when called
