@@ -1,5 +1,0 @@
-### shrek wiki 
-
-- functions
-
-shrekisloveshrekislife();
